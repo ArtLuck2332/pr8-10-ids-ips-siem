@@ -1,0 +1,20 @@
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in USER mode
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: cpu: CPUs/cores online: 4
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: suricata: Setting engine mode to IDS mode by default
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: exception-policy: master exception-policy set to: auto
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: suricata: Preparing unexpected signal handling
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: logopenfile: fast output device (regular) initialized: fast.log
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: logopenfile: stats output device (regular) initialized: stats.log
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: detect: 1 rule files processed. 1 rules successfully loaded, 0 rules failed, 0 rules skipped
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: detect: 1 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Notice: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+[460337 - W#01] 2026-12-12 10:47:04 Info: pcap: Starting file run for /home/kali/Downloads/PR8-10_Mamanishvili/reports/run-20261212T084638Z/synthetic-scan.pcap
+[460337 - W#01] 2026-12-12 10:47:04 Info: pcap: pcap file /home/kali/Downloads/PR8-10_Mamanishvili/reports/run-20261212T084638Z/synthetic-scan.pcap end of file reached (pcap err code 0)
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Notice: suricata: Signal Received.  Stopping engine.
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: suricata: time elapsed 0.032s
+[460337 - W#01] 2026-12-12 10:47:04 Notice: pcap: read 1 file, 12 packets, 648 bytes
+[460335 - Suricata-Main] 2026-12-12 10:47:04 Info: counters: Alerts: 1
+[460336 - US] 2026-12-12 10:47:04 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket' closed

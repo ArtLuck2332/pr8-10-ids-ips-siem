@@ -1,0 +1,17 @@
+reading from file /home/kali/Downloads/PR8-10_Mamanishvili/reports/run-20261212T084638Z/live.pcap, link-type EN10MB (Ethernet), snapshot length 262144
+10:46:52.987618 IP 172.31.81.11.36474 > 172.31.81.10.8080: Flags [S], seq 1157927623, win 64240, options [mss 1460,sackOK,TS val 1326166264 ecr 0,nop,wscale 9], length 0
+10:46:52.987661 IP 172.31.81.10.8080 > 172.31.81.11.36474: Flags [S.], seq 2804667458, ack 1157927624, win 65160, options [mss 1460,sackOK,TS val 640376521 ecr 1326166264,nop,wscale 9], length 0
+10:46:52.987696 IP 172.31.81.11.36474 > 172.31.81.10.8080: Flags [.], ack 1, win 126, options [nop,nop,TS val 1326166264 ecr 640376521], length 0
+10:46:52.987886 IP 172.31.81.11.36474 > 172.31.81.10.8080: Flags [P.], seq 1:128, ack 1, win 126, options [nop,nop,TS val 1326166265 ecr 640376521], length 127: HTTP: GET /health HTTP/1.1
+10:46:52.987926 IP 172.31.81.10.8080 > 172.31.81.11.36474: Flags [.], ack 128, win 128, options [nop,nop,TS val 640376522 ecr 1326166265], length 0
+10:46:52.989288 IP 172.31.81.10.8080 > 172.31.81.11.36474: Flags [P.], seq 1:146, ack 128, win 128, options [nop,nop,TS val 640376523 ecr 1326166265], length 145: HTTP: HTTP/1.0 200 OK
+10:46:52.989336 IP 172.31.81.11.36474 > 172.31.81.10.8080: Flags [.], ack 146, win 126, options [nop,nop,TS val 1326166266 ecr 640376523], length 0
+10:46:52.989372 IP 172.31.81.10.8080 > 172.31.81.11.36474: Flags [P.], seq 146:180, ack 128, win 128, options [nop,nop,TS val 640376523 ecr 1326166266], length 34: HTTP
+10:46:52.989393 IP 172.31.81.11.36474 > 172.31.81.10.8080: Flags [.], ack 180, win 126, options [nop,nop,TS val 1326166266 ecr 640376523], length 0
+10:46:52.989508 IP 172.31.81.10.8080 > 172.31.81.11.36474: Flags [F.], seq 180, ack 128, win 128, options [nop,nop,TS val 640376523 ecr 1326166266], length 0
+10:46:52.989962 IP 172.31.81.11.36474 > 172.31.81.10.8080: Flags [F.], seq 128, ack 181, win 126, options [nop,nop,TS val 1326166267 ecr 640376523], length 0
+10:46:52.989986 IP 172.31.81.10.8080 > 172.31.81.11.36474: Flags [.], ack 129, win 128, options [nop,nop,TS val 640376524 ecr 1326166267], length 0
+10:46:53.241584 IP 172.31.81.11.36478 > 172.31.81.10.8080: Flags [S], seq 1665604358, win 64240, options [mss 1460,sackOK,TS val 2109701437 ecr 0,nop,wscale 9], length 0
+10:46:53.241780 IP 172.31.81.10.8080 > 172.31.81.11.36478: Flags [S.], seq 191578293, ack 1665604359, win 65160, options [mss 1460,sackOK,TS val 3765804439 ecr 2109701437,nop,wscale 9], length 0
+10:46:53.241971 IP 172.31.81.11.36478 > 172.31.81.10.8080: Flags [.], ack 1, win 126, options [nop,nop,TS val 2109701438 ecr 3765804439], length 0
+10:46:53.243066 IP 172.31.81.11.36478 > 172.31.81.10.8080: Flags [P.], seq 1:128, ack 1, win 126, options [nop,nop,TS val 2109701439 ecr 3765804439], length 127: HTTP: GET /health HTTP/1.1

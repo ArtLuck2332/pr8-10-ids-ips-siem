@@ -1,0 +1,3 @@
+11/15/2023-00:13:20.300000  [**] [1:810002:1] LAB synthetic SYN activity threshold 4 [**] [Classification: (null)] [Priority: 2] {TCP} 192.0.2.12:40003 -> 198.51.100.10:8080
+11/15/2023-00:13:20.700000  [**] [1:810002:1] LAB synthetic SYN activity threshold 4 [**] [Classification: (null)] [Priority: 2] {TCP} 192.0.2.12:40007 -> 198.51.100.10:8080
+11/15/2023-00:13:20.051424  [**] [1:810002:1] LAB synthetic SYN activity threshold 4 [**] [Classification: (null)] [Priority: 2] {TCP} 192.0.2.12:40011 -> 198.51.100.10:8080

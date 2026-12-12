@@ -1,0 +1,4 @@
+{"utc": "2026-12-12T08:46:55.815060+00:00", "scenario": "signal", "n": 1, "status": 401, "error": null, "ms": 5.262}
+{"utc": "2026-12-12T08:46:56.068803+00:00", "scenario": "signal", "n": 2, "status": 401, "error": null, "ms": 3.142}
+{"utc": "2026-12-12T08:46:56.321865+00:00", "scenario": "signal", "n": 3, "status": 401, "error": null, "ms": 2.148}
+{"utc": "2026-12-12T08:46:56.574551+00:00", "scenario": "signal", "n": 4, "status": 401, "error": null, "ms": 2.023}

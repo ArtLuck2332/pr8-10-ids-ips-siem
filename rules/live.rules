@@ -1,0 +1,1 @@
+alert http 172.31.81.11 any -> 172.31.81.10 8080 (msg:"LAB repeated synthetic HTTP training signal"; flow:established,to_server; http.uri; content:"/training-event"; startswith; threshold:type threshold, track by_src, count 3, seconds 15; sid:810001; rev:1; priority:1;)

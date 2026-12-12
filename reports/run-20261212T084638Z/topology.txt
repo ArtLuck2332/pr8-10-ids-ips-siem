@@ -1,0 +1,8 @@
+NAME                                IMAGE              COMMAND                  SERVICE      CREATED         STATUS                   PORTS
+artem-pr810-helpdesk-control-1      python:3.11-slim   "sleep infinity"         control      4 seconds ago   Up 4 seconds             
+artem-pr810-helpdesk-target-1       python:3.11-slim   "python -u /lab/serv…"   target       4 seconds ago   Up 4 seconds (healthy)   
+artem-pr810-helpdesk-testclient-1   python:3.11-slim   "sleep infinity"         testclient   4 seconds ago   Up 4 seconds             
+/artem-pr810-helpdesk-target-1 172.31.81.10
+/artem-pr810-helpdesk-testclient-1 172.31.81.11
+/artem-pr810-helpdesk-control-1 172.31.81.12
+Internal=true 172.31.81.0/24

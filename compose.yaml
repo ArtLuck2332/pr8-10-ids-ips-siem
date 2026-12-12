@@ -1,0 +1,37 @@
+name: artem-pr810-helpdesk
+services:
+  target:
+    image: python:3.11-slim
+    command: [python, -u, /lab/server.py]
+    volumes:
+      - ./app:/lab:ro
+    networks:
+      lab:
+        ipv4_address: 172.31.81.10
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+  testclient:
+    image: python:3.11-slim
+    command: [sleep, infinity]
+    volumes:
+      - ./app:/lab:ro
+    networks:
+      lab:
+        ipv4_address: 172.31.81.11
+  control:
+    image: python:3.11-slim
+    command: [sleep, infinity]
+    volumes:
+      - ./app:/lab:ro
+    networks:
+      lab:
+        ipv4_address: 172.31.81.12
+networks:
+  lab:
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.31.81.0/24

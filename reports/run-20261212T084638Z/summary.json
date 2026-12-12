@@ -1,0 +1,71 @@
+{
+  "phases": {
+    "baseline-test": {
+      "total": 4,
+      "http_200": 4,
+      "statuses": {
+        "200": 4
+      },
+      "median_success_ms": 3.613
+    },
+    "baseline-control": {
+      "total": 4,
+      "http_200": 4,
+      "statuses": {
+        "200": 4
+      },
+      "median_success_ms": 2.881
+    },
+    "signals": {
+      "total": 4,
+      "http_200": 0,
+      "statuses": {
+        "401": 4
+      },
+      "median_success_ms": null
+    },
+    "after-test": {
+      "total": 4,
+      "http_200": 0,
+      "statuses": {
+        "None": 4
+      },
+      "median_success_ms": null
+    },
+    "after-control": {
+      "total": 4,
+      "http_200": 4,
+      "statuses": {
+        "200": 4
+      },
+      "median_success_ms": 2.893
+    }
+  },
+  "live_alerts": 1,
+  "baseline_alerts": 0,
+  "live_alerts_by_sid": {
+    "810001": 1
+  },
+  "ips_actions": 1,
+  "offline_threshold_comparison": {
+    "synthetic-scan": {
+      "low": 3,
+      "high": 1
+    },
+    "synthetic-syn-burst": {
+      "low": 3,
+      "high": 1
+    },
+    "synthetic-low-volume": {
+      "low": 0,
+      "high": 0
+    }
+  },
+  "limitations": [
+    "Synthetic SYN PCAP only; not real scan/flood.",
+    "HTTP signal endpoint returns fixed 401, no password guessing.",
+    "Reactive namespace firewall, not inline IPS.",
+    "Latency sample only, no load test.",
+    "No NAT or production SIEM."
+  ]
+}
